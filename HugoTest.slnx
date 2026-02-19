@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SeewoServiceAssistant/SeewoServiceAssistant.vcxproj" Id="3628528f-f502-4610-bc6e-0529e6b090c6" />
+</Solution>
